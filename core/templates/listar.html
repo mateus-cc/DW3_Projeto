@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Listar</title>
+</head>
+<body>
+    <h1>Lista de Links</h1>
+    
+    <ul>
+        {% for link in links %}
+            <li>
+                {{ link.titulo }} - {{ link.link }} 
+                | <a href="{% url 'editar_link' link.id %}">Editar</a>
+            </li>
+        {% endfor %}
+    </ul>
+    
+</body>
+</html>

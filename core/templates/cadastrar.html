@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar Link</title>
+</head>
+<body>
+    <h1>Cadastrar Novo Link</h1>
+    
+    <form method="POST" action="{% url 'cadastrar_link' %}">
+        {% csrf_token %}
+        
+        <label>Título:</label><br>
+        <input type="text" name="titulo" required><br><br>
+        
+        <label>URL (Link):</label><br>
+        <input type="url" name="link" required><br><br>
+        
+        <button type="submit">Salvar Link</button>
+    </form>
+</body>
+</html>

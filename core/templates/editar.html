@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Editar Link</title>
+</head>
+<body>
+    <h1>Editar Link</h1>
+    
+    <form method="POST" action="{% url 'editar_link' link.id %}">
+        {% csrf_token %}
+        
+        <label>Título:</label><br>
+        <input type="text" name="titulo" value="{{ link.titulo }}" required><br><br>
+        
+        <label>URL (Link):</label><br>
+        <input type="url" name="link" value="{{ link.link }}" required><br><br>
+        
+        <button type="submit">Salvar Alterações</button>
+    </form>
+</body>
+</html>
